@@ -1,7 +1,6 @@
 <Solution>
   <Folder Name="/Classes/">
     <File Path="Concern.cs" />
-    <File Path="ResourceTypes.cs" />
   </Folder>
   <Folder Name="/Classes/Production/">
     <File Path="CoalMine.cs" />

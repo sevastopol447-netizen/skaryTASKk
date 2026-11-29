@@ -1,13 +1,14 @@
 ﻿using System;
+using System.Collections.Generic;
 
-abstract class Production
+public class Production
 {
-        public int readonly id
-        public int autoink = 1
-        public string name
-        public List<byte> recipeList
-        public byte activeRecipe
-        public double efficiency
+    public int id;
+    public int autoink = 1;
+    public string name;
+    public List<byte> recipeList;
+    public byte activeRecipe;
+    public double efficiency;
 
     public Production(string name, List<byte> recipeList, byte activeRecipe, double efficiency)
 	{
