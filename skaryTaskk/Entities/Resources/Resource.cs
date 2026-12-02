@@ -11,7 +11,7 @@ public enum ResourceTypes
     lead = 7,
     fuel = 8,
     plastic = 9,
-    kettle =10
+    kettle = 10
 }
 
 
@@ -23,10 +23,10 @@ public class Resource
     public int price;
     public ResourceTypes type;
 
-    public Resource(string name, int price, ResourceTypes type)
+    public Resource(int price, ResourceTypes type)
     {
         id = autoink++;
-        this.name = name;
+        name = type.ToString();
         this.price = price;
         this.type = type;
     }

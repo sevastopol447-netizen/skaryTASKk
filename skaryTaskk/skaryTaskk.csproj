@@ -91,7 +91,6 @@
     <Compile Include="Entities\Buildings\Powerplant.cs" />
     <Compile Include="Entities\Buildings\Production.cs" />
     <Compile Include="Entities\Resources\Resource.cs" />
-    <Compile Include="Entities\Resources\ResourceTypes.cs" />
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
