@@ -17,8 +17,8 @@ public enum ResourceTypes
 
 public class Resource
 {
-    public int id;
-    public int autoink = 1;
+    public readonly int id;
+    private static int autoink = 1;
     public string name;
     public int price;
     public ResourceTypes type;

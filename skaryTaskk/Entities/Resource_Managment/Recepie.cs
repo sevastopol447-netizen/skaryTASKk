@@ -5,19 +5,20 @@ namespace skaryTaskk.Entities.Resource_Managment
 {
     internal class Recepie
     {
-        public int id;
-        public int autoink = 1;
-        public string name;
-        public Dictionary<Resource, int> requiredResourcesList;
-        public Dictionary<Resource, int> receivedResourcesList;
-        public int duration;
+        public readonly int id;
+        private static int autoink = 1;
+        private string name;
+        private Dictionary<Resource, int> requiredResourcesList;
+        private Dictionary<Resource, int> receivedResourcesList;
+        private int duration;
 
         public Recepie(string name, int duration)
         {
             id = autoink++;
             this.name = name;
             this.duration = duration;
-            requiredResourcesList = receivedResourcesList = new Dictionary<Resource, int>();
+            requiredResourcesList = new Dictionary<Resource, int>();
+            receivedResourcesList = new Dictionary<Resource, int>();
         }
 
         public void AddIngredient(Resource resource, int amount)

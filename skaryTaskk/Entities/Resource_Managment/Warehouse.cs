@@ -8,9 +8,9 @@ namespace skaryTaskk.Entities.Resource_Managment
 {
     internal class Warehouse
     {
-        public int id;
-        public int autoink = 1;
-        public List<Resource> resourceList;
+        public readonly int id;
+        private static int autoink = 1;
+        private List<Resource> resourceList;
 
         public Warehouse()
         {

@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 public class Production
 {
-    public int id;
+    public readonly int id;
     public int autoink = 1;
     public string name;
     public List<byte> recipeList;
