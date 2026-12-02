@@ -25,5 +25,19 @@ namespace skaryTaskk.Entities.Resource_Managment
         {
             resourceList.Remove(resource);
         }
+        public void AddManyOfResourse(Resource resource, int amount)
+        {
+            for (int i = 0; i < amount; i++)
+            {
+                AddResource(resource);
+            }
+        }
+        public void RemoveManyOfResourse(Resource resource, int amount)
+        {
+            for (int i = 0; i < amount; i++)
+            {
+                RemoveResource(resource);
+            }
+        }
     }
 }
