@@ -92,6 +92,7 @@
     <Compile Include="Entities\Buildings\Production.cs" />
     <Compile Include="Entities\Resource_Managment\Recepie.cs" />
     <Compile Include="Entities\Resource_Managment\Resource.cs" />
+    <Compile Include="Entities\Resource_Managment\Warehouse.cs" />
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>

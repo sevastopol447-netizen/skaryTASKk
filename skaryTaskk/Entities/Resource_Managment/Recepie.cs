@@ -14,6 +14,7 @@ namespace skaryTaskk.Entities.Resource_Managment
 
         public Recepie(string name, int duration)
         {
+            id = autoink++;
             this.name = name;
             this.duration = duration;
             requiredResourcesList = receivedResourcesList = new Dictionary<Resource, int>();
@@ -27,6 +28,16 @@ namespace skaryTaskk.Entities.Resource_Managment
         public void AddOutput(Resource resource, int amount)
         {
             receivedResourcesList.Add(resource, amount);
+        }
+
+        public Dictionary<Resource, int> GetRecepieIngredients()
+        {
+            return requiredResourcesList;
+        }
+
+        public Dictionary<Resource, int> GetRecepieOutput()
+        {
+            return receivedResourcesList;
         }
     }
 }
